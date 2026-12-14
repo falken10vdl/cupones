@@ -1,0 +1,7 @@
+name: fork-first-proof
+on: [pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "the fork's checks ran for the fork-first proof"
